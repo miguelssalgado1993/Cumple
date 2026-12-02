@@ -120,7 +120,7 @@ h1, p { margin: 0; }
   font-weight: 900;
   font-size: clamp(3.25rem, 11vw, 7.5rem);
   line-height: .92;
-  max-width: 9ch;
+  max-width: 12ch;
   padding-bottom: .06em;
   background: var(--rainbow);
   -webkit-background-clip: text;
